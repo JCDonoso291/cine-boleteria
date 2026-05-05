@@ -1,0 +1,25 @@
+{
+  "peliculas": [
+    {
+      "id": 1,
+      "titulo": "Dune: Parte Dos",
+      "horario": "20:30 hs",
+      "precio": 4500,
+      "img": "https://image.tmdb.org/t/p/w500/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg"
+    },
+    {
+      "id": 2,
+      "titulo": "Kung Fu Panda 4",
+      "horario": "18:00 hs",
+      "precio": 3500,
+      "img": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg"
+    },
+    {
+      "id": 3,
+      "titulo": "Godzilla y Kong: El Nuevo Imperio",
+      "horario": "22:15 hs",
+      "precio": 4000,
+      "img": "https://image.tmdb.org/t/p/w500/z1p34vh7dEOnLDmyCrlUVLuoDzd.jpg"
+    }
+  ]
+}

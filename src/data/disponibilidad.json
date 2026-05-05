@@ -1,0 +1,43 @@
+{
+  "disponibilidad": [
+    {
+      "peliculaId": 1,
+      "asientos": [
+        { "id": "A1", "fila": "A", "numero": 1, "ocupado": true },
+        { "id": "A2", "fila": "A", "numero": 2, "ocupado": true },
+        { "id": "A3", "fila": "A", "numero": 3, "ocupado": false },
+        { "id": "A4", "fila": "A", "numero": 4, "ocupado": false },
+        { "id": "B1", "fila": "B", "numero": 1, "ocupado": false },
+        { "id": "B2", "fila": "B", "numero": 2, "ocupado": false },
+        { "id": "B3", "fila": "B", "numero": 3, "ocupado": true },
+        { "id": "B4", "fila": "B", "numero": 4, "ocupado": false }
+      ]
+    },
+    {
+      "peliculaId": 2,
+      "asientos": [
+        { "id": "A1", "fila": "A", "numero": 1, "ocupado": false },
+        { "id": "A2", "fila": "A", "numero": 2, "ocupado": false },
+        { "id": "A3", "fila": "A", "numero": 3, "ocupado": false },
+        { "id": "A4", "fila": "A", "numero": 4, "ocupado": true },
+        { "id": "B1", "fila": "B", "numero": 1, "ocupado": true },
+        { "id": "B2", "fila": "B", "numero": 2, "ocupado": true },
+        { "id": "B3", "fila": "B", "numero": 3, "ocupado": false },
+        { "id": "B4", "fila": "B", "numero": 4, "ocupado": false }
+      ]
+    },
+    {
+      "peliculaId": 3,
+      "asientos": [
+        { "id": "A1", "fila": "A", "numero": 1, "ocupado": true },
+        { "id": "A2", "fila": "A", "numero": 2, "ocupado": false },
+        { "id": "A3", "fila": "A", "numero": 3, "ocupado": true },
+        { "id": "A4", "fila": "A", "numero": 4, "ocupado": false },
+        { "id": "B1", "fila": "B", "numero": 1, "ocupado": true },
+        { "id": "B2", "fila": "B", "numero": 2, "ocupado": false },
+        { "id": "B3", "fila": "B", "numero": 3, "ocupado": true },
+        { "id": "B4", "fila": "B", "numero": 4, "ocupado": false }
+      ]
+    }
+  ]
+}
